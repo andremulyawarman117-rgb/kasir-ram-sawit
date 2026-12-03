@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Kasir Ram Sawit",
+  "short_name": "Kasir Ram",
+  "description": "Kasir pembelian tandan buah segar (TBS) sawit: timbang, sortasi, bayar, nota, tutup kasir.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F2F5F1",
+  "theme_color": "#0F2E21",
+  "categories": ["business", "finance"],
+  "icons": [
+    { "src": "/logo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/logo-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Tiket baru", "short_name": "Tiket", "url": "/tiket/create", "icons": [{ "src": "/logo-192.png", "sizes": "192x192" }] },
+    { "name": "Kasir / Bayar", "short_name": "Kasir", "url": "/kasir", "icons": [{ "src": "/logo-192.png", "sizes": "192x192" }] }
+  ]
+}

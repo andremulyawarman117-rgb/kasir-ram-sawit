@@ -1,0 +1,25 @@
+KASIR RAM SAWIT, MULTI-RAM (Windows, PowerShell di dalam folder ini)
+
+A. COBA DI LAPTOP
+1. composer install
+2. php artisan migrate:fresh --seed      (jawab yes kalau ditanya buat database.sqlite)
+3. php artisan serve
+4. Buka http://127.0.0.1:8000
+
+Akun demo (password semuanya: password), ada 2 ram contoh dengan data terpisah:
+  admin@platform.test   Admin platform (membuat ram baru)
+  owner@ram.test        Pemilik Ram Sawit Makmur     kasir@ram.test   Kasir Makmur
+  owner2@ram.test       Pemilik Ram Sawit Sentosa    kasir2@ram.test  Kasir Sentosa
+
+Buka dari HP (satu Wi-Fi): php artisan serve --host=0.0.0.0 --port=8000
+lalu di HP buka http://IP-LAPTOP:8000. (Pasang ke layar utama baru bisa lewat HTTPS, lihat B.)
+
+B. DIPAKAI BANYAK RAM DARI ANDROID & iPHONE
+Pasang di server dengan HTTPS: baca DEPLOY.md (langkah lengkap, cadangan data, cara pasang di HP).
+
+C. TES
+php vendor/bin/phpunit      (membuktikan data tiap ram tidak bocor ke ram lain)
+
+PENTING: migrasi ditulis ulang untuk multi-ram, jadi database lama harus dibuat ulang (migrate:fresh).
+.env lokal sudah berisi APP_KEY dan APP_DEMO=true. Di server pakai .env.production.example.
+Detail fitur: README.md. Daftar perubahan: CHANGELOG.md.
